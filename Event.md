@@ -1,0 +1,1 @@
+/* Docs for Event module coming soon */
