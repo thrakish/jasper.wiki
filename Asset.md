@@ -1,0 +1,1 @@
+/* Docs for Asset module soon to come */
