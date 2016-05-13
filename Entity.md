@@ -1,4 +1,4 @@
-# Entities
+# Entity
 Jasper makes use of several modules. One of the most important ones is the Entity module.
 An entity could be the player in your game, platforms, walls, a GUI component, and much more; entities are game objects.
 Entities are created by the Entitiy.inst method, and added to the game's entities with Entity.addEntity like so:
