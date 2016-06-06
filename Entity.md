@@ -26,10 +26,16 @@ There are many existing entity classes in Jasper. They can be extended, and conf
 in classes include:
 * **entity** <-- contains basic x, y, w, h common to all entities
 * **rect** <-- contains drawing instructions for a rectangle. a type of entity
-* **solid** <-- contains basic collision. a type of rectangle
+* **circ** <-- contains drawing instructions for a circle. a type of entity
+* **shape** <-- relays the constructor to make a rect or a circ
+* **composite** <-- An entity made of other entities (layered sprite, a map, a gui)
+* **component** <-- A GUI component. a composite entity. 
+* **widget** <-- A component that nests other components. A GUI Container.
+* **text** <-- An entity that is text on the screen.
+* **label** <-- A component with two layers, a shape entity and text entity. 
 * **sprite** <-- an image based entity. supports animations. a type of solid
 * **tile** <-- a type of sprite that makes up a map. a type of sprite
-* **map** <-- a map that uses data from a tmx file. an entity made of entities.
+* **map** <-- a map that uses data from a tmx file. an composite entity.
 
 ## Extending a Class
 Classes can be extended using the Entity.newClass method. Jaspers Entity.inst method uses the factory pattern to create entities. That factory is extensible. This is how you could extend the solid class:
