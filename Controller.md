@@ -18,7 +18,7 @@ jas.Entity.newClass("player", function (mutator) {
     RIGHT_DOWN: function() {
       instance.x += spd;
     },
-    DOWN_DOWN; function () {
+    DOWN_DOWN: function () {
       instance.y += spd;
     },
     LEFT_DOWN: function () {
